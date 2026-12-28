@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.14.1](https://github.com/KB1RMA/14cux-gauge/compare/v0.14.0...v0.14.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump the runtime group across 1 directory with 7 updates ([#149](https://github.com/KB1RMA/14cux-gauge/issues/149)) ([8003b0a](https://github.com/KB1RMA/14cux-gauge/commit/8003b0ad4712213e68aeb75a17c04a08b4b99988))
+* update zod to a patched version that cannot exhaust memory on oversized input ([f6d41df](https://github.com/KB1RMA/14cux-gauge/commit/f6d41dff77b17b1425b2977dee5ce9e0f9df069c))
+
 ## [0.14.0](https://github.com/KB1RMA/14cux-gauge/compare/v0.13.1...v0.14.0) (2026-11-15)
 
 
